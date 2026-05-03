@@ -1,0 +1,23 @@
+{
+  "idea": "Frequency-Domain LCS",
+  "date": "2026-05-03",
+  "n_images": 100,
+  "n_classes": 5,
+  "wavelet": "haar",
+  "l2_distance_mean": 39.93668746948242,
+  "l2_distance_std": 11.166060447692871,
+  "l2_per_class_mean": [
+    34.261558532714844,
+    35.964027404785156,
+    41.735286712646484,
+    44.4874267578125,
+    43.235145568847656
+  ],
+  "silhouette_dwt_ll_l2": -0.16298000514507294,
+  "silhouette_dwt_ll_dino": 0.018587620928883553,
+  "silhouette_original": 0.06679990887641907,
+  "failure_threshold": 0.05,
+  "passed": false,
+  "model": "dinov2_vitb14",
+  "feature_dim": 768
+}
